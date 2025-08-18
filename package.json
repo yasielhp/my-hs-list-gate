@@ -6,7 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "cf:build": "npx --yes @cloudflare/next-on-pages@latest build"
   },
   "dependencies": {
     "react": "19.1.0",
