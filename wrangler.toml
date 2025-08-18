@@ -1,5 +1,6 @@
 name = "my-hs-list-gate"
 compatibility_date = "2025-08-18"
+compatibility_flags = ["nodejs_compat"]
 
 # Cloudflare Pages build output for Next on Pages
 pages_build_output_dir = ".vercel/output/static"
